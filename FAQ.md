@@ -30,6 +30,8 @@ Jag skulle säga; Använd den [nya KonCEPT boken](http://akademin.ssa.se/files/k
 
 ### Boken är alldeles för tjock! Måste den inte delas upp?
 
+Det håller vi med om! KonCEPT var en bok som var tänkt som en lärobok men som blev mer som ett uppslag. Därför innehåller boken både en hel del förklarande element men också en hel del data och information som redan certifierade amatörer kan slå upp och finna användbart. Därför har vi haft på bordet många olika idéer för hur man ska lösa det här problemet varav en av dom var att dela upp efter teknik, reglemente. Ett annat sätt att göra det är att plocka ut de delarna som har med pedagogik att göra till en separat KonCEPT Lärobok medan allt referensmaterial så som data och tabeller hamnar i KonCEPT Referensbok.
+
 ### KonCEPT har gamla och dåliga bilder. Ska dom inte uppdateras?
 
 SSA behöver börja trycka böcker för att det ska finnas att köpa. Det här inledande arbetet har varit att digitalisera, rätta och förbättra så att boken uppfyller HAREC-kraven. Vi har alltså inte fokuserat på att göra illustrationer pedagogiska eller materialet utbildningsvänligt. Det finns helt enkelt inte tid. Det här innebär att vi kommer att göra dessa saker i framtiden efter att vi har gjort en bok som går att tryckas inom en snar framtid.
