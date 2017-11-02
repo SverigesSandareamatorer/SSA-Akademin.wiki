@@ -135,4 +135,3 @@ Här går vi igenom i runda slängar hur ett arbetssätt med Pull Requests funge
 9.  När det är gjort och eventuella förändringar är korrigerade genom att göra dessa och push:a upp dessa från lokalt till fjärrepot så kan du skapa din Pull Request.
 
 10. Ta da! Nu har du skapat en Pull Request och diskussionen över den är öppen.
-> :warning: WORK IN PROGRESS!!!
