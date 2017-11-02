@@ -2,7 +2,9 @@
 
 Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 
-> Svaren uppdaterade **2017-11-02**. Svaren kan ha förändrats sedan dess men förmodligen inte mycket.
+> :warning: Den här artikeln är inte färdigställd
+
+> :bulb: Svaren uppdaterade **2017-11-02**. Svaren kan ha förändrats sedan dess men förmodligen inte mycket.
 
 ## Allmänt
 
