@@ -28,6 +28,8 @@ Jag skulle säga; Använd den [nya KonCEPT boken](http://akademin.ssa.se/files/k
 
 ### Varför jobbar ni med att uppdatera KonCEPT som utbildningsbok istället för "Bli Radioamatör"?
 
+När arbetet började så beslutades att utbildningsmaterialet måste vara HAREC-komplett, d.v.s. att det måste täcka alla krav på utbildningsmaterial som står i HAREC. Det gjordes en undersökning och den kom fram till att KonCEPT var överlägset bättre än "Bli Sändaramatör" (som hade stora luckor i HAREC-täckningen) och därför fattades beslutet att arbeta med den bok som var mest komplett enligt HAREC.
+
 ### Boken är alldeles för tjock! Måste den inte delas upp?
 
 Det håller vi med om! KonCEPT var en bok som var tänkt som en lärobok men som blev mer som ett uppslag. Därför innehåller boken både en hel del förklarande element men också en hel del data och information som redan certifierade amatörer kan slå upp och finna användbart. Därför har vi haft på bordet många olika idéer för hur man ska lösa det här problemet varav en av dom var att dela upp efter teknik, reglemente. Ett annat sätt att göra det är att plocka ut de delarna som har med pedagogik att göra till en separat KonCEPT Lärobok medan allt referensmaterial så som data och tabeller hamnar i KonCEPT Referensbok.
