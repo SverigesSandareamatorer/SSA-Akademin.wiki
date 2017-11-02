@@ -32,6 +32,10 @@ Jag skulle säga; Använd den [nya KonCEPT boken](http://akademin.ssa.se/files/k
 
 ### KonCEPT har gamla och dåliga bilder. Ska dom inte uppdateras?
 
+SSA behöver börja trycka böcker för att det ska finnas att köpa. Det här inledande arbetet har varit att digitalisera, rätta och förbättra så att boken uppfyller HAREC-kraven. Vi har alltså inte fokuserat på att göra illustrationer pedagogiska eller materialet utbildningsvänligt. Det finns helt enkelt inte tid. Det här innebär att vi kommer att göra dessa saker i framtiden efter att vi har gjort en bok som går att tryckas inom en snar framtid.
+
+Illustrationerna (som texten) är rakt scannade ur KonCEPT (första upplagan) men texten är på vissa ställen ändrad och har vissa tillägg. Bilderna har fått ta en lägre prioritet där men dom kommer också att uppdatera och där vill vi ha så mycket hjälp som möjligt ifrån andra intresserade att göra dom så pedagogiska som möjligt.
+
 ### Materialet i KonCEPT är inte pedagogiskt. Ska ni göra något åt det?
 
 ### 
