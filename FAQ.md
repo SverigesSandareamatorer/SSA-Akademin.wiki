@@ -13,6 +13,22 @@ Vi är ett gäng radioamatörer och lyssnaramatörer som vill uppdatera SSA:s ut
 
 ### Vad är SSA-Akademins mål? Vad gör ni?
 
+I vårt första möte sa vi följande:
+
+Syftet med gruppen är att...
+
+- undersöka hur och på vilka sätt utbildningen under SSA kan moderniseras.
+	- med modernisering syftas här utnyttjandet av både digital teknik och dess möjligheter samt metoder som tidigare ej använts inom SSA
+- ta fram konkreta förslag på hur moderniseringen ska genomföras
+- genomföra dessa moderniseringar
+
+Målet med gruppens arbete är att...
+
+- fler ska vilja ta utbildningen för att bli radioamatör
+- de som examineras ska göra bättre ifrån sig på provet
+- de som deltar i utbildningen ska känna att det är en bra utbildning
+
+
 ## KonCEPT
 
 ### Vilken version av KonCEPT gäller för certskrivningen?
