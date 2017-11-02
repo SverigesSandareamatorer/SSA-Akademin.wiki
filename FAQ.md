@@ -15,18 +15,18 @@ Vi är ett gäng radioamatörer och lyssnaramatörer som vill uppdatera SSA:s ut
 
 I vårt första möte sa vi följande:
 
-Syftet med gruppen är att...
-
-- undersöka hur och på vilka sätt utbildningen under SSA kan moderniseras.
-	- med modernisering syftas här utnyttjandet av både digital teknik och dess möjligheter samt metoder som tidigare ej använts inom SSA
-- ta fram konkreta förslag på hur moderniseringen ska genomföras
-- genomföra dessa moderniseringar
-
-Målet med gruppens arbete är att...
-
-- fler ska vilja ta utbildningen för att bli radioamatör
-- de som examineras ska göra bättre ifrån sig på provet
-- de som deltar i utbildningen ska känna att det är en bra utbildning
+> Syftet med gruppen är att...
+>
+> - undersöka hur och på vilka sätt utbildningen under SSA kan moderniseras.
+> 	- med modernisering syftas här utnyttjandet av både digital teknik och dess möjligheter samt metoder som tidigare ej använts inom SSA
+> - ta fram konkreta förslag på hur moderniseringen ska genomföras
+> - genomföra dessa moderniseringar
+>
+> Målet med gruppens arbete är att...
+>
+> - fler ska vilja ta utbildningen för att bli radioamatör
+> - de som examineras ska göra bättre ifrån sig på provet
+> - de som deltar i utbildningen ska känna att det är en bra utbildning
 
 
 ## KonCEPT
@@ -62,4 +62,21 @@ Illustrationerna (som texten) är rakt scannade ur KonCEPT (första upplagan) me
 
 ## Övrigt
 
-### Ska inte SSA-Akademin göra en webb-baserad interaktiv utbildning där studenten får omedelbar feedback?  
+### Ska inte SSA-Akademin göra en webb-baserad interaktiv utbildning där studenten får omedelbar feedback?
+
+Ja, det har vi planer på! Under första mötet sa vi att vi ville skapa en webbplattform:
+
+> Webbplattformen ska...
+>
+> - vara interaktiv
+> 	- ...inte bara förmedla information som text, illustrationer och video utan också utmana användaren till att använda sin nyförvärvade kunskap bland annat genom frågeformulär men gärna även genom andra övningar.
+> 	- ...testa användaren ofta så att denne vet vilka kunskapsluckor som finns och vad som användaren kan. Detta är även information som läraren kan ta del av för att få en uppfattning om vilka svårigheter studenterna har.
+> 	- ...ge feedback till användaren och gärna ge användaren en förklaring till vad som blev rätt, vad som blev fel och varför.
+> - vara uppbyggd i moduler(/moment)
+> 	- ...ge användaren en tydlig bild över vilka moduler användaren har behärskat och vilka som användaren behöver jobba mer på.
+> 	- ...vara uppbyggd så att lärarna stöds i hur kursen kan genomföras samtidigt som den ska kunna vara flexibel för de lärare som vill ha ett eget upplägg.
+> 	- ...göra det tydligare för både lärare och användare vart relevant information kan hittas för att klara respektive modul samt fördjupning för de som är intresserade.
+> 	- ...helst ha ett pedagogiskt upplägg som är uppbyggd efter HAREC (CEPT T/R 61-02) för att underlätta framtida utveckling av material och för att harmonisera utbildningen med standarden i sig.
+> - stödja olika inlärningssätt
+> 	- ...framföra utbildningsmaterialet på olika sätt så att så många inlärningsstilar som möjligt täcks.
+> - ...kunna användas i såväl distansutbildning som ett komplement i klassrummet (t.ex. Flipped Classroom).
