@@ -15,6 +15,17 @@ Vi är ett gäng radioamatörer och lyssnaramatörer som vill uppdatera SSA:s ut
 
 ## KonCEPT
 
+### Vilken version av KonCEPT gäller för certskrivningen?
+**Kort svar:** Officiellt är det den gamla men den nya, även fast den inte är klar med all granskning ärver visserligen alla fel men nästan alla dom är rättade i utkast-versionen av den nya utöver att den nya är nästintill HAREC-komplett.
+
+**Långt svar:** Andra upplagan av KonCEPT som vi arbetar med här är inte än så länge klar med granskning. Det innebär att det finns ställen där en tryckfelsnisse kan ha smugit sig in. Boken (som regelbundet publiceras på [akademin.ssa.se/files/koncept-pdf/](http://akademin.ssa.se/files/koncept-pdf/)) är mycket nära ett tryck nu och har många förbättringar och rättningar som den gamla boken inte har och är bland annat nästintill HAREC-komplett. Det största problemet nu egentligen med den upplagan vi arbetar med är layout som kan vara ganska konstig på sina ställen men det håller layout-teamet på att arbeta med.
+
+Du kan bara köpa den [första upplagan av KonCEPT](http://www.ssa.se/hamshop/index.php?route=product/product&product_id=72&search=koncept) på [Hamshop](http://ssa.se/hamshop/) så om du vill ha ett fysiskt exemplar så finns det inget val.
+
+*Officiellt* så gäller fortfarande "gamla" KonCEPT (första upplagan).
+
+Jag skulle säga; Använd den [nya KonCEPT boken](http://akademin.ssa.se/files/koncept-pdf/) (även fast den inte är klar) och bortse ifrån layoutmässiga fel. Den nya upplagan innehåller förbättringar av den gamla och det är egentligen på de nya bitarna som det kan bli fel på. I vilket fall så innehåller den nya upplagan i värsta fall de gamla felen som finns kvar sedan första upplagan och fel i de tillagda bitarna men efter långt arbete så kan jag försäkra dig om att vi har fixat en stor mängd fel.
+
 ### Varför jobbar ni med att uppdatera KonCEPT som utbildningsbok istället för "Bli Radioamatör"?
 
 ### Boken är alldeles för tjock! Måste den inte delas upp?
