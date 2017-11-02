@@ -14,6 +14,10 @@ Pull Requests används som ett sätt att på ett kontrollerat sätt låta folk k
 
 Låt oss till en början säga att du vill tillföra något till SSA-Akademins projekt på GitHub där du har registrerat en användare vid namn *user*. Den här guiden antar att du har språk "Engelska" på GitHub. Vi kommer inte att gå in på hur brancher fungerar här heller. Det är inte nödvändigt att kunna när det kommer till Pull Requests men bra om man lär sig det senare då det hjälper ens arbetsflöde i Git oerhört mycket. 
 
+### Konfigurera Git och GitHub
+
+Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så att vi har ett arbetssätt där vi kan använda oss av Pull Requests.
+
 1.  Logga in och besök projektets GitHub-sida (i vårt fall https://github.com/SverigesSandareamatorer/SSA-Akademin)
 
 2.  > Eftersom vi inte har rättigheter att skriva till projektets repo så måste vi göra vår egen, så kallade, *fork* (typ klon) av projektets repo.
@@ -91,9 +95,44 @@ Låt oss till en början säga att du vill tillföra något till SSA-Akademins p
     > git pull upstream
     > git stash pop
     > ```
-    > Det dessa tre kommandon gör är att först lägga undan dina förändringar, sedan hämta hem förändringarna uppströms ifrån projektets repo och sedan när det är gjort lägga dina förändringar "ovanpå" de som hämtades. I de flesta fall brukar det här lösa problemet men om en konflikt uppstår som inte Git kan hantera så måste du göra en merge och det är en helt annan guide för det.
+    > Det dessa tre kommandon gör är att först lägga undan dina förändringar (stash), sedan hämta hem förändringarna uppströms ifrån projektets repo (pull) och sedan när det är gjort lägga dina förändringar "ovanpå" de som hämtades (stash pop). I de flesta fall brukar det här lösa problemet men om en konflikt uppstår som inte Git kan hantera så måste du göra en merge och det är en helt annan guide för det.
 
 10.  Nu är du klar! Allt är uppsatt för att kunna göra en Pull Request.
 
 
+### Gör en Pull Reuquest
+
+Här går vi igenom i runda slängar hur ett arbetssätt med Pull Requests fungerar men det är viktigt att komma ihåg att det finns en massa goda principer med Git som man bör hålla sig till men dessa tar vi inte upp just nu då det skulle bli alldeles för komplicerat. Den förmodligen största förbättringen i arbetssätt är att använda brancher och det när något som jag definitiv rekommenderar att använda.
+
+1.  Börja med att hämta hem de senaste förändringarna uppströms ifrån projektets repo på GitHub med vår konfigurerade remote *upstream*:
+
+        git pull upstream
+
+2.  Gör förändringarna du vill bidra med och commit:a dom.
+
+3.  Push:a dina förändringar till ditt fork:ade fjärrepot av projektrepot.
+
+4.  Gå in på GitHub sidan för ditt fork:ade fjärrrepo (i vårt exempel med användare *user*: https://github.com/user/SSA-Akademin).
+
+5.  Klicka på "Pull Request" länken just till höger ovanför listan med filer.
+
+6.  I den här vyn jämför du de förändringar som du föreslår i ditt repo (head fork) med ursprungsfilerna i projektets repo (base fork). Till vänster väljer du vilket repo och branch du vill skicka Pull Requesten till (i vårt fall, projektets repo) och till höger väljer du vilket repo och branch du vill hämta förändringarna ifrån (i vårt fall, ditt fork:ade fjärrepo). I vårt fall vill vi ta förändringarna ifrån *master* branchen i ditt fjärrepo och skicka dom till *master* branchen i projektrepot. I vårt fall borde det se ut något så här:
+
+    **base fork**: SverigesSandareamatorer/SSA-Akademin, **base**: master — **head fork**: user/SSA-Akademin, **compare** master
+
+    Nedan borde du se en diff (skillnaden mellan dina förändringar i ditt fjärrepo och det som finns i projektets repo). Kontrollera och se att det stämmer överens med vad du vill skicka in för förändringar.
+
+7.  När du är klar med det kan du gå vidare genom att klicka "Create Pull Request".
+
+8.  > Nu kommer du till nästa vy som tillåter dig att sätta en rubrik och en beskrivning om vad din Pull Request innehåller och varför den behövs.
+    
+    Ovan för rubrik och beskrivningsfältet står det ibland följande:
+
+    *Before you submit a pull request please review the contributing guidelines for this repository.*
+
+    Läs dessa guidelines innan du bidrar till projektet. Dom kommer att ge dig information som hjälper dig att undvika att din Pull Request blir avfärdad omedelbart på grund av att den inte lever upp till kraven.
+
+9.  När det är gjort och eventuella förändringar är korrigerade genom att göra dessa och push:a upp dessa från lokalt till fjärrepot så kan du skapa din Pull Request.
+
+10. Ta da! Nu har du skapat en Pull Request och diskussionen över den är öppen.
 > :warning: WORK IN PROGRESS!!!
