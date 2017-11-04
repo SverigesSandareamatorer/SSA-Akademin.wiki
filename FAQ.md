@@ -6,6 +6,12 @@ Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 
 > :bulb: Svaren uppdaterade **2017-11-02**. Svaren kan ha förändrats sedan dess men förmodligen inte mycket.
 
+- [Allmänt](#allmänt)
+  - [Vilka är SSA-Akademin?](#vilka-är-ssa-akademin)
+  - [Vad är SSA-Akademins mål? Vad gör ni?](#vad-är-ssa-akademins-mål-vad-gör-ni)
+- [KonCEPT](#koncept)
+  - [Vilken version av KonCEPT gäller för certskrivningen?](#vilken-version-av-koncept-gäller-för-certskrivningen)
+
 ## Allmänt
 
 ### Vilka är SSA-Akademin?
