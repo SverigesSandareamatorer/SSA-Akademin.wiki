@@ -6,16 +6,19 @@ Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 
 > :bulb: Svaren uppdaterade **2017-11-02**. Svaren kan ha förändrats sedan dess men förmodligen inte mycket.
 
-- [Allmänt](#allmänt)
+- [Allmänt](#0)
   - [Vilka är SSA-Akademin?](#1)
-  - [Vad är SSA-Akademins mål? Vad gör ni?](#vad-är-ssa-akademins-mål-vad-gör-ni)
-- [KonCEPT](#koncept)
-  - [Vilken version av KonCEPT gäller för certskrivningen?](#vilken-version-av-koncept-gäller-för-certskrivningen)
-  - []()
-  - []()
-  - []()
+  - [Vad är SSA-Akademins mål? Vad gör ni?](#2)
+- [KonCEPT](#3)
+  - [Vilken version av KonCEPT gäller för certskrivningen?](#4)
+  - [Varför jobbar ni med att uppdatera KonCEPT som utbildningsbok istället för "Bli Radioamatör"?](#5)
+  - [Boken är alldeles för tjock! Måste den inte delas upp?](#6)
+  - [KonCEPT har gamla och dåliga bilder. Ska dom inte uppdateras?](#7)
+  - [Materialet i KonCEPT är inte pedagogiskt. Ska ni göra något åt det?](#8)
+- [Övrigt](#9)
+  - [Ska inte SSA-Akademin göra en webb-baserad interaktiv utbildning där studenten får omedelbar feedback?](#10)
 
-## Allmänt
+## Allmänt <a name="0"></a>
 
 ### Vilka är SSA-Akademin? <a name="1"></a>
 Vi är ett gäng radioamatörer och lyssnaramatörer som vill uppdatera SSA:s utbildningsmateral som har börjat bli lite gammalt på sista tiden. Hösten 2016 startades gruppen och har i ett år arbetat med att uppdatera innehållet i KonCEPT. Gruppen har ingen officiell list med medlemmar men har några som är hyfsat regelbundna. Arbetet är helt ideellt och gruppen välkomnar bidrag för att uppdatera och förnya SSA:s utbildningsmaterial och metoder.
