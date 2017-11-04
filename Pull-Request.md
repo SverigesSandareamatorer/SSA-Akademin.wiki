@@ -112,6 +112,8 @@ Här går vi igenom i runda slängar hur ett arbetssätt med Pull Requests funge
 
 3.  Push:a dina förändringar till ditt fork:ade fjärrepot av projektrepot.
 
+        git push origin
+
 4.  Gå in på GitHub sidan för ditt fork:ade fjärrrepo (i vårt exempel med användare *user*: https://github.com/user/SSA-Akademin).
 
 5.  Klicka på "Pull Request" länken just till höger ovanför listan med filer.
