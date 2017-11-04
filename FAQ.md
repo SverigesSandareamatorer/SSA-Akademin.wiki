@@ -7,14 +7,15 @@ Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 > :bulb: Svaren uppdaterade **2017-11-02**. Svaren kan ha förändrats sedan dess men förmodligen inte mycket.
 
 - [Allmänt](#allmänt)
-  - [Vilka är SSA-Akademin?](#vilka-är-ssa-akademin)
+  - [Vilka är SSA-Akademin?](#1)
   - [Vad är SSA-Akademins mål? Vad gör ni?](#vad-är-ssa-akademins-mål-vad-gör-ni)
 - [KonCEPT](#koncept)
   - [Vilken version av KonCEPT gäller för certskrivningen?](#vilken-version-av-koncept-gäller-för-certskrivningen)
+  - []()
 
 ## Allmänt
 
-### Vilka är SSA-Akademin?
+### Vilka är SSA-Akademin? <a name="1"></a>
 Vi är ett gäng radioamatörer och lyssnaramatörer som vill uppdatera SSA:s utbildningsmateral som har börjat bli lite gammalt på sista tiden. Hösten 2016 startades gruppen och har i ett år arbetat med att uppdatera innehållet i KonCEPT. Gruppen har ingen officiell list med medlemmar men har några som är hyfsat regelbundna. Arbetet är helt ideellt och gruppen välkomnar bidrag för att uppdatera och förnya SSA:s utbildningsmaterial och metoder.
 
 ### Vad är SSA-Akademins mål? Vad gör ni?
