@@ -70,7 +70,7 @@ Illustrationerna (som texten) är rakt scannade ur KonCEPT (första upplagan) me
 
 ### Materialet i KonCEPT är inte pedagogiskt. Ska ni göra något åt det? <a name="8"></a>
 
-
+Ja! Vi har till en början fokuserat på att bara digitalisera och se till att boken inte innehåller fel och är komplett med HAREC. När boken är korrekt och är komplett kan vi fokusera på att göra den pedagogisk och det är planer vi har diskuterat.
 
 ## Övrigt <a name="9"></a>
 
