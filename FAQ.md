@@ -18,12 +18,14 @@ Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 - [Övrigt](#9)
   - [Ska inte SSA-Akademin göra en webb-baserad interaktiv utbildning där studenten får omedelbar feedback?](#10)
 
-## Allmänt <a name="0"></a>
+<a name="0"></a>
+## Allmänt 
 
-### Vilka är SSA-Akademin? <a name="1"></a>
+<a name="1"></a>
+### Vilka är SSA-Akademin? 
 Vi är ett gäng radioamatörer och lyssnaramatörer som vill uppdatera SSA:s utbildningsmateral som har börjat bli lite gammalt på sista tiden. Hösten 2016 startades gruppen och har i ett år arbetat med att uppdatera innehållet i KonCEPT. Gruppen har ingen officiell list med medlemmar men har några som är hyfsat regelbundna. Arbetet är helt ideellt och gruppen välkomnar bidrag för att uppdatera och förnya SSA:s utbildningsmaterial och metoder.
 
-### Vad är SSA-Akademins mål? Vad gör ni? <a name="2"></a>
+### Vad är SSA-Akademins mål? Vad gör ni? 
 
 I vårt första möte sa vi följande:
 
