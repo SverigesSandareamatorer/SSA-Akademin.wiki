@@ -7,6 +7,7 @@ Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 - [Allmänt](#0)
   - [Vilka är SSA-Akademin?](#1)
   - [Vad är SSA-Akademins mål? Vad gör ni?](#2)
+  - [Kan man gå med i SSA-Akademin?](#11)
 - [KonCEPT](#3)
   - [Vilken version av KonCEPT gäller för certskrivningen?](#4)
   - [Varför jobbar ni med att uppdatera KonCEPT som utbildningsbok istället för "Bli Radioamatör"?](#5)
@@ -21,7 +22,7 @@ Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 
 <a name="1"></a>
 ### Vilka är SSA-Akademin? 
-Vi är ett gäng radioamatörer och lyssnaramatörer som vill uppdatera SSA:s utbildningsmateral som har börjat bli lite gammalt på sista tiden. Hösten 2016 startades gruppen och har i ett år arbetat med att uppdatera innehållet i KonCEPT. Gruppen har ingen officiell list med medlemmar men har några som är hyfsat regelbundna. Arbetet är helt ideellt och gruppen välkomnar bidrag för att uppdatera och förnya SSA:s utbildningsmaterial och metoder.
+Vi är ett gäng radioamatörer och lyssnaramatörer som vill uppdatera SSA:s utbildningsmateral som har börjat bli lite gammalt på sista tiden. Hösten 2016 startades gruppen och har i ett år arbetat med att uppdatera innehållet i KonCEPT. Gruppen har ingen officiell list med medlemmar men har några som är hyfsat regelbundna. Arbetet är helt ideellt och gruppen välkomnar bidrag för att uppdatera och förnya SSA:s utbildningsmaterial och metoder. [Kontakta oss](https://github.com/SverigesSandareamatorer/SSA-Akademin#kontakt).
 
 <a name="2"></a>
 ### Vad är SSA-Akademins mål? Vad gör ni? 
@@ -40,6 +41,11 @@ I vårt första möte sa vi följande:
 > - fler ska vilja ta utbildningen för att bli radioamatör
 > - de som examineras ska göra bättre ifrån sig på provet
 > - de som deltar i utbildningen ska känna att det är en bra utbildning
+
+<a name="11"></a>
+### Kan man gå med i SSA-Akademin?
+
+Självklart! Vi är uppbyggd av ideella krafter och vi ska inte ses som en "elitgrupp" utan som ett kollektivt arbete för att göra kurslitteraturen och utbildningen till SSA bättre. Vi har möten lite då och då där vi koordinerar våra krafter till det arbete som behövs göras för tillfället. Vill du delta så är det bara att [kontakta oss](https://github.com/SverigesSandareamatorer/SSA-Akademin#kontakt).
 
 <a name="3"></a>
 ## KonCEPT 
