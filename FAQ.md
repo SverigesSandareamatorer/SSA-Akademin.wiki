@@ -72,6 +72,8 @@ När arbetet började så beslutades att utbildningsmaterialet måste vara HAREC
 
 Det håller vi med om! KonCEPT var en bok som var tänkt som en lärobok men som blev mer som ett uppslag. Därför innehåller boken både en hel del förklarande element men också en hel del data och information som redan certifierade amatörer kan slå upp och finna användbart. Därför har vi haft på bordet många olika idéer för hur man ska lösa det här problemet varav en av dom var att dela upp efter teknik, reglemente. Ett annat sätt att göra det är att plocka ut de delarna som har med pedagogik att göra till en separat KonCEPT Lärobok medan allt referensmaterial så som data och tabeller hamnar i KonCEPT Referensbok.
 
+Vi hävdar att det är bättre med ett uppslagsverk som kan ge svar på alla frågor som en blivande radioamatör kan ha än en smal bok som är snabb att läsa.
+
 <a name="7"></a>
 ### KonCEPT har gamla och dåliga bilder. Ska dom inte uppdateras? 
 
