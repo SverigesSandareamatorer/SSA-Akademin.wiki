@@ -2,8 +2,6 @@
 
 Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 
-> :bulb: Svaren uppdaterade **2017-11-02**. Svaren kan ha förändrats sedan dess men förmodligen inte mycket.
-
 - [Allmänt](#0)
   - [Vilka är SSA-Akademin?](#1)
   - [Vad är SSA-Akademins mål? Vad gör ni?](#2)
