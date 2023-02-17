@@ -1,4 +1,4 @@
-# FAQ (Frequently Asked Questions)
+# Frågor och svar (eng. FAQ)
 
 Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 
