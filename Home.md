@@ -5,3 +5,4 @@ Här finns bra information om vad vi gör, vad det här arbetet syftar till och 
 - [[Svar på vanliga frågor vi får|FAQ]]
 - [Hur bidrar jag till KonCEPT? (CONTRIBUTING.md)](../blob/master/.github/CONTRIBUTING.md)
 - [[Vad är en Pull Request och hur skapar man en PR?|Pull Request]]
+- [[Detaljerad instruktion för att göra en release|Releaseinstruktion]]
