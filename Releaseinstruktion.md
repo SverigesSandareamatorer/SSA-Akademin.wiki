@@ -1,6 +1,6 @@
 # Release-instruktion
 
-Release-anteckningar för **KonCEPT för Radioamatörcertifikat**. För att göra
+Release-anteckningar för **KonCEPT för Amatörradiocertifikat**. För att göra
 release av tryckoriginal av KonCEPT ska följande steg göras:
 
 ## Beslut om release
@@ -13,7 +13,7 @@ andra upplagan tredje tryckningen (v2.2.0) till andra upplagan fjärde
 tryckningen ger v2.3.0.
 
 ## Uppdatering av tryckort-sidan
-Uppdatera [`koncept/tryckort.tex`](koncept/tryckort.tex) att beskriva t.ex. ”Andra upplagan, fjärde tryckningen”.
+Uppdatera filen [`koncept/tryckort.tex`](koncept/tryckort.tex) att beskriva t.ex. ”Andra upplagan, fjärde tryckningen”.
 
 ## Uppdatering av version
 Uppdatera filen [`VERSION.txt`](VERSION.txt) till att innehålla den numeriska versionen, t.ex. ”2.3.0”.
