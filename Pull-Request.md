@@ -1,4 +1,4 @@
-# Pull Requests
+# Pull Request
 
 > :bulb: Den här artikeln antar att läsaren har en hum om vad Git är, vad repository innebär, grundläggande terminalkunskaper i Bash och har Git installerat på datorn.
 
@@ -6,17 +6,17 @@
 
 En Pull Request (PR) är en begäran ifrån (oftast) en användare till (oftast) ett projekt för att projektägarna ska dra (eng. *pull*) förändringar ifrån användarens repository (repo) till projekt-repot. PR används för att kunna hämta in bidrag till projekt vare sig det kommer ifrån en annan branch i samma repo eller om det är ett externt bidrag ifrån någons privata repo.
 
-## Hur används Pull Requests?
+## Hur används Pull Request?
 
-Pull Requests används som ett sätt att på ett kontrollerat sätt låta folk komma med förbättringar och bidra till ett projekt men utan att ge dom rättigheten att direkt skicka sina förändringar till projektet. 
+Pull Request används som ett sätt att på ett kontrollerat sätt låta folk komma med förbättringar och bidra till ett projekt men utan att ge dom rättigheten att direkt skicka sina förändringar till projektet. 
 
 ## Guide: Skapa en Pull Request
 
-Låt oss till en början säga att du vill tillföra något till SSA-Akademins projekt på GitHub där du har registrerat en användare vid namn *user*. Den här guiden antar att du har språk "Engelska" på GitHub. Vi kommer inte att gå in på hur brancher fungerar här heller. Det är inte nödvändigt att kunna när det kommer till Pull Requests men bra om man lär sig det senare då det hjälper ens arbetsflöde i Git oerhört mycket. 
+Låt oss till en början säga att du vill tillföra något till SSA-Akademins projekt på GitHub där du har registrerat en användare vid namn *user*. Den här guiden antar att du har språk "Engelska" på GitHub. Vi kommer inte att gå in på hur brancher fungerar här heller. Det är inte nödvändigt att kunna när det kommer till Pull Request men bra om man lär sig det senare då det hjälper ens arbetsflöde i Git oerhört mycket. 
 
 ### Konfigurera Git och GitHub
 
-Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så att vi har ett arbetssätt där vi kan använda oss av Pull Requests.
+Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så att vi har ett arbetssätt där vi kan använda oss av Pull Request.
 
 1.  Logga in och besök projektets GitHub-sida (i vårt fall https://github.com/SverigesSandareamatorer/SSA-Akademin)
 
@@ -26,7 +26,7 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 
 3.  > När du har gjort det så ser du upptill på sidan att det inte längre står `SverigesSandareamatorer/SSA-Akademin` utan att det nu står `user/SSA-Akademin`. Det är för att vi nu är inne på din egen fork (klon) av projektets repo. Här kan du göra vad som helst utan att det påverkar någon annan och det är en av styrkorna med Git.
     > 
-    > Det vi har skapat nu är ett fjärrepository på GitHub som vi kan använda för att göra Pull Requests (vilket vi kommer till senare) men först måste vi ansluta fjärrepot till ett repo vi har lokalt på datorn så att vi kan jobba med förändringarna. Det är viktigt att komma ihåg att dessa är två olika repon som vi flyttar förändringarna emellan genom kommandona `git pull <repo>` och `git push <repo>`.
+    > Det vi har skapat nu är ett fjärrepository på GitHub som vi kan använda för att göra Pull Request (vilket vi kommer till senare) men först måste vi ansluta fjärrepot till ett repo vi har lokalt på datorn så att vi kan jobba med förändringarna. Det är viktigt att komma ihåg att dessa är två olika repon som vi flyttar förändringarna emellan genom kommandona `git pull <repo>` och `git push <repo>`.
 
     När du är på din egen fork av projektrepot (i vårt exempel med användare *user*: https://github.com/user/SSA-Akademin), kolla till höger så ska det finnas en klargrön knapp med texten "*Clone or Download*". Klicka på knappen och kopiera länken som står där. Det borde vara någonting i den här stilen: (notera att den här länken slutar med `.git`)
 
@@ -80,14 +80,14 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 
         git pull upstream
 
-    > :bulb: **TIPS:** Ibland kan en `git pull` resultera i följande fel:
+    > :bulb: **TIPS:** Ibland kan en <kbd>git pull</kbd> resultera i följande fel:
     > ```
     > error: Your local changes to the following files would be overwritten by merge:
     > exempel.fil
     > Please, commit your changes or stash them before you can merge.
     > Aborting
     > ```
-    > Det kan vara jätteförvirrande till en början men vad det här felet innebär är att det finns filer som har konflikter i sig då du har gjort förändringar lokalt på din dator som du inte har commit:at. I de flesta fall så kan du lösa felet genom att använda dig av `git stash` som "sätter undan" dina förändringar och tillåter dig att "ta fram" dom igen vid ett senare tillfälle. 
+    > Det kan vara jätteförvirrande till en början men vad det här felet innebär är att det finns filer som har konflikter i sig då du har gjort förändringar lokalt på din dator som du inte har commit:at. I de flesta fall så kan du lösa felet genom att använda dig av <kbd>git stash</kbd> som "sätter undan" dina förändringar och tillåter dig att "ta fram" dom igen vid ett senare tillfälle. 
     >
     > Efter att du har fått det där felet så brukar det här oftast lösa det:
     > ```
@@ -102,7 +102,7 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 
 ### Gör en Pull Reuquest
 
-Här går vi igenom i runda slängar hur ett arbetssätt med Pull Requests fungerar men det är viktigt att komma ihåg att det finns en massa goda principer med Git som man bör hålla sig till men dessa tar vi inte upp just nu då det skulle bli alldeles för komplicerat. Den förmodligen största förbättringen i arbetssätt är att använda brancher och det när något som jag definitiv rekommenderar att använda.
+Här går vi igenom i runda slängar hur ett arbetssätt med Pull Request fungerar men det är viktigt att komma ihåg att det finns en massa goda principer med Git som man bör hålla sig till men dessa tar vi inte upp just nu då det skulle bli alldeles för komplicerat. Den förmodligen största förbättringen i arbetssätt är att använda brancher och det när något som jag definitiv rekommenderar att använda.
 
 1.  Börja med att hämta hem de senaste förändringarna uppströms ifrån projektets repo på GitHub med vår konfigurerade remote *upstream*:
 
