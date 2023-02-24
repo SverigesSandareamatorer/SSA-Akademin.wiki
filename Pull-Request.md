@@ -41,15 +41,14 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
     Det här klonar hem din fork av projekt-repot till din lokala dator till en nyskapad mapp (som i vårt fall heter *SSA-Akademin*). 
 
 5.  Gå in i den nyskapade mappen så finner du alla projektets filer och repot utcheckad i branchen *master*. Nu behöver vi kontrollera att vårt lokala repo är konfigurerat så att vi kan *push:a* de förändringar vi gör till vårt fork:ade fjärrepo på GitHub. Det kan vi göra genom att köra följande kommando i repot:
-    
-    ```
-    git remote -v
 
+    ```console
+    $ git remote -v
     origin  https://github.com/user/SSA-Akademin (fetch)
     origin  https://github.com/user/SSA-Akademin (push)
     ```
 
-    När vi klonar med `git clone` som vi gjorde tidigare så sätts automatiskt fjärrepot upp som "remote" *origin*.
+    När vi klonar med <kbd>git clone</kbd> som vi gjorde tidigare så sätts automatiskt fjärrepot upp som "remote" *origin*.
 
 6.  Låt oss säga nu att vi har gjort förändringar som vi tror skulle gynna projektet och vill att dom ska dras in i projektet. Då ser vi till att allt är commit:at och klart innan vi skickar upp. För enkelhetens skull så säger vi att allt har gjorts i branchen *master* (den branchen som du börjar i och som du förmodligen fortfarande är i om du inte medvetet har ändrat branch).
 
@@ -121,14 +120,18 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 Här går vi igenom i runda slängar hur ett arbetssätt med Pull Request fungerar men det är viktigt att komma ihåg att det finns en massa goda principer med Git som man bör hålla sig till men dessa tar vi inte upp just nu då det skulle bli alldeles för komplicerat. Den förmodligen största förbättringen i arbetssätt är att använda brancher och det när något som jag definitiv rekommenderar att använda.
 
 1.  Börja med att hämta hem de senaste förändringarna uppströms ifrån projektets repo på GitHub med vår konfigurerade remote *upstream*:
+
     ```sh
     git pull upstream
     ```
+
 2.  Gör förändringarna du vill bidra med och commit:a dom.
 
 3.  Push:a dina förändringar till ditt fork:ade fjärrepot av projektrepot.
 
-        git push origin
+    ```sh
+    git push origin
+    ```
 
 4.  Gå in på GitHub sidan för ditt fork:ade fjärrrepo (i vårt exempel med användare *user*: https://github.com/user/SSA-Akademin).
 
