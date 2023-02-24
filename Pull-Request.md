@@ -100,7 +100,7 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 10.  Nu är du klar! Allt är uppsatt för att kunna göra en Pull Request.
 
 
-### Gör en Pull Reuquest
+### Gör en Pull Request
 
 Här går vi igenom i runda slängar hur ett arbetssätt med Pull Request fungerar men det är viktigt att komma ihåg att det finns en massa goda principer med Git som man bör hålla sig till men dessa tar vi inte upp just nu då det skulle bli alldeles för komplicerat. Den förmodligen största förbättringen i arbetssätt är att använda brancher och det när något som jag definitiv rekommenderar att använda.
 
@@ -126,14 +126,14 @@ Här går vi igenom i runda slängar hur ett arbetssätt med Pull Request funger
 
 7.  När du är klar med det kan du gå vidare genom att klicka "Create Pull Request".
 
-8.  > Nu kommer du till nästa vy som tillåter dig att sätta en rubrik och en beskrivning om vad din Pull Request innehåller och varför den behövs.
+8.  Nu kommer du till nästa vy som tillåter dig att sätta en rubrik och en beskrivning om vad din Pull Request innehåller och varför den behövs.
     
-    Ovan för rubrik och beskrivningsfältet står det ibland följande:
+    Ovanför rubrik och beskrivningsfältet står det ibland följande:
 
-    *Before you submit a pull request please review the contributing guidelines for this repository.*
+    > Before you submit a pull request please review the contributing guidelines for this repository.
 
     Läs dessa guidelines innan du bidrar till projektet. Dom kommer att ge dig information som hjälper dig att undvika att din Pull Request blir avfärdad omedelbart på grund av att den inte lever upp till kraven.
 
 9.  När det är gjort och eventuella förändringar är korrigerade genom att göra dessa och push:a upp dessa från lokalt till fjärrepot så kan du skapa din Pull Request.
 
-10. Ta da! Nu har du skapat en Pull Request och diskussionen över den är öppen.
+10. Ta da! Nu har du skapat en Pull Request och diskussionen om den är öppen.
