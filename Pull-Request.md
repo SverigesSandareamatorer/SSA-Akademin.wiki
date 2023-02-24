@@ -20,11 +20,11 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 
 1.  Logga in och besök projektets GitHub-sida (i vårt fall https://github.com/SverigesSandareamatorer/SSA-Akademin)
 
-2.  > Eftersom vi inte har rättigheter att skriva till projektets repo så måste vi göra vår egen, så kallade, *fork* (typ klon) av projektets repo.
+2.  Eftersom vi inte har rättigheter att skriva till projektets repo så måste vi göra vår egen, så kallade, *fork* (typ klon) av projektets repo.
 
     Klicka på knappen "Fork" uppe till höger.
 
-3.  > När du har gjort det så ser du upptill på sidan att det inte längre står `SverigesSandareamatorer/SSA-Akademin` utan att det nu står `user/SSA-Akademin`. Det är för att vi nu är inne på din egen fork (klon) av projektets repo. Här kan du göra vad som helst utan att det påverkar någon annan och det är en av styrkorna med Git.
+3.  När du har gjort det så ser du upptill på sidan att det inte längre står `SverigesSandareamatorer/SSA-Akademin` utan att det nu står `user/SSA-Akademin`. Det är för att vi nu är inne på din egen fork (klon) av projektets repo. Här kan du göra vad som helst utan att det påverkar någon annan och det är en av styrkorna med Git.
     > 
     > Det vi har skapat nu är ett fjärrepository på GitHub som vi kan använda för att göra Pull Request (vilket vi kommer till senare) men först måste vi ansluta fjärrepot till ett repo vi har lokalt på datorn så att vi kan jobba med förändringarna. Det är viktigt att komma ihåg att dessa är två olika repon som vi flyttar förändringarna emellan genom kommandona `git pull <repo>` och `git push <repo>`.
 
@@ -33,9 +33,9 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
         https://github.com/user/SSA-Akademin.git
 
 4.  Gå till din Git Bash och navigera dig till den mapp som du vill lägga ditt Git-repo i. Sedan är det dags att hämta hem ditt repo ifrån GitHub servern till din lokala dator.
-
-        git clone https://github.com/user/SSA-Akademin.git
-
+    ```sh
+    git clone https://github.com/user/SSA-Akademin.git
+    ```
     Det här klonar hem din fork av projekt-repot till din lokala dator till en nyskapad mapp (som i vårt fall heter *SSA-Akademin*). 
 
 5.  Gå in i den nyskapade mappen så finner du alla projektets filer och repot utcheckad i branchen *master*. Nu behöver vi kontrollera att vårt lokala repo är konfigurerat så att vi kan *push:a* de förändringar vi gör till vårt fork:ade fjärrepo på GitHub. Det kan vi göra genom att köra följande kommando i repot:
@@ -49,12 +49,12 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 
     När vi klonar med `git clone` som vi gjorde tidigare så sätts automatiskt fjärrepot upp som "remote" *origin*.
 
-6.  > Låt oss säga nu att vi har gjort förändringar som vi tror skulle gynna projektet och vill att dom ska dras in i projektet. Då ser vi till att allt är commit:at och klart innan vi skickar upp. För enkelhetens skull så säger vi att allt har gjorts i branchen *master* (den branchen som du börjar i och som du förmodligen fortfarande är i om du inte medvetet har ändrat branch).
+6.  Låt oss säga nu att vi har gjort förändringar som vi tror skulle gynna projektet och vill att dom ska dras in i projektet. Då ser vi till att allt är commit:at och klart innan vi skickar upp. För enkelhetens skull så säger vi att allt har gjorts i branchen *master* (den branchen som du börjar i och som du förmodligen fortfarande är i om du inte medvetet har ändrat branch).
 
     Börja med att skicka upp förändringarna till servern:
-
-        git push origin
-
+    ```sh
+    git push origin
+    ```
     Du kommer nu att få en prompt som frågar om användarnamn och sedan om lösenord (tecknen i lösenordsfältet är osynliga men skriv på och tryck enter när du är färdig så ska du se att det fungerar). Fyll i dessa uppgifter och kör.
 
     > :bulb: **TIPS:** Det kan snabbt bli jobbigt att skriva användarnamn och lösenord om man skickar upp till servern ofta och då kan man ställa in så att Git "kommer ihåg" användarnamn och lösenord. Det görs så här:
@@ -105,9 +105,9 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 Här går vi igenom i runda slängar hur ett arbetssätt med Pull Request fungerar men det är viktigt att komma ihåg att det finns en massa goda principer med Git som man bör hålla sig till men dessa tar vi inte upp just nu då det skulle bli alldeles för komplicerat. Den förmodligen största förbättringen i arbetssätt är att använda brancher och det när något som jag definitiv rekommenderar att använda.
 
 1.  Börja med att hämta hem de senaste förändringarna uppströms ifrån projektets repo på GitHub med vår konfigurerade remote *upstream*:
-
-        git pull upstream
-
+    ```sh
+    git pull upstream
+    ```
 2.  Gör förändringarna du vill bidra med och commit:a dom.
 
 3.  Push:a dina förändringar till ditt fork:ade fjärrepot av projektrepot.
