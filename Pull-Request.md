@@ -114,7 +114,6 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 
 10.  Nu är du klar! Allt är uppsatt för att kunna göra en Pull Request.
 
-
 ### Gör en Pull Request
 
 Här går vi igenom i runda slängar hur ett arbetssätt med Pull Request fungerar men det är viktigt att komma ihåg att det finns en massa goda principer med Git som man bör hålla sig till men dessa tar vi inte upp just nu då det skulle bli alldeles för komplicerat. Den förmodligen största förbättringen i arbetssätt är att använda brancher och det när något som jag definitiv rekommenderar att använda.
@@ -127,13 +126,13 @@ Här går vi igenom i runda slängar hur ett arbetssätt med Pull Request funger
 
 2.  Gör förändringarna du vill bidra med och commit:a dom.
 
-3.  Push:a dina förändringar till ditt fork:ade fjärrepot av projektrepot.
+3.  Push:a dina förändringar till ditt fork:ade fjärrepot av projektrepot:
 
     ```sh
     git push origin
     ```
 
-4.  Gå in på GitHub sidan för ditt fork:ade fjärrrepo (i vårt exempel med användare *user*: https://github.com/user/SSA-Akademin).
+4.  Gå in på GitHub-sidan för ditt fork:ade fjärrrepo (i vårt exempel med användare *user*: https://github.com/user/SSA-Akademin).
 
 5.  Klicka på "Pull Request" länken just till höger ovanför listan med filer.
 
