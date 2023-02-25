@@ -1,6 +1,6 @@
 # Pull Request
 
-> :bulb: Den här artikeln antar att läsaren har en hum om vad Git är, vad repository innebär, grundläggande terminalkunskaper i Bash och har Git installerat på datorn.
+:bulb: Den här artikeln antar att läsaren har en hum om vad Git är, vad repository innebär, grundläggande terminalkunskaper i Bash och har Git installerat på datorn.
 
 ## Vad är en Pull Request?
 
@@ -40,7 +40,7 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 
     Det här klonar hem din fork av projekt-repot till din lokala dator till en nyskapad mapp (som i vårt fall heter *SSA-Akademin*). 
 
-5.  Gå in i den nyskapade mappen så finner du alla projektets filer och repot utcheckad i branchen *master*. Nu behöver vi kontrollera att vårt lokala repo är konfigurerat så att vi kan *push:a* de förändringar vi gör till vårt fork:ade fjärrepo på GitHub. Det kan vi göra genom att köra följande kommando i repot:
+5.  Gå in i den nyskapade mappen så finner du alla projektets filer och repot utcheckad i branchen *master*. Nu behöver vi kontrollera att vårt lokala repo är konfigurerat så att vi kan *push:a* de förändringar vi gör till vårt fork:ade fjärrepo på GitHub. Det kan vi göra genom att köra följande kommando i repot och kontrollera att svaret ser ut så här:
 
     ```console
     $ git remote -v
@@ -60,7 +60,7 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 
     Du kommer nu att få en prompt som frågar om användarnamn och sedan om lösenord (tecknen i lösenordsfältet är osynliga men skriv på och tryck enter när du är färdig så ska du se att det fungerar). Fyll i dessa uppgifter och kör.
 
-    <table><tr><td>:bulb: TIPS</td></tr>
+    <table><tr><th>:bulb: TIPS</th></tr>
     <tr><td>Det kan snabbt bli jobbigt att skriva användarnamn och lösenord om man skickar upp till servern ofta och då kan man ställa in så att Git "kommer ihåg" användarnamn och lösenord. Det görs så här:
     
      ```sh
@@ -90,7 +90,7 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
     git pull upstream
     ```
 
-    <table><tr><td>:bulb: TIPS</td></tr>
+    <table><tr><th>:bulb: TIPS</th></tr>
     <tr><td>Ibland kan en <kbd>git pull</kbd> resultera i följande fel:
 
     ```
