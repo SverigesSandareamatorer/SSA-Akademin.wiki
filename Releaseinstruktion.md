@@ -1,6 +1,6 @@
 # Release-instruktion
 
-Release-anteckningar för **KonCEPT för Amatörradiocertifikat**. För att göra
+Release-anteckningar för **KonCEPT för amatörradiocertifikat**. För att göra
 release av tryckoriginal av KonCEPT ska följande steg göras:
 
 ## Beslut om release
@@ -23,7 +23,7 @@ Lägg till viktiga förändringar sedan förra tryckningen i filen [CHANGELOG.md
 Se till så länkarna i dokumentet pekar till rätt versioner.
 
 ## Gör commit av förändringarna
-Gör en <kbd>git commit</kbd> av alla förändringar med versionsnumret, dvs. t.ex. ”v2.3.0” som
+Gör en <kbd>git commit</kbd> av alla förändringar med versionsnumret, t.ex. ”v2.3.0”, som
 commit-meddelande.
 
 ## Tagga med GitHub-release
