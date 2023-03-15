@@ -15,6 +15,8 @@ tryckningen ger v2.3.0.
 ## Uppdatering av tryckort-sidan
 Uppdatera filen [`koncept/tryckort.tex`](https://github.com/SverigesSandareamatorer/SSA-Akademin/blob/master/koncept/tryckort.tex) att beskriva t.ex. ”Andra upplagan, fjärde tryckningen”.
 
+Kontrollera och uppdatera vid behov tryckort och tryckår.
+
 ## Uppdatering av version
 Uppdatera filen [`VERSION.txt`](https://github.com/SverigesSandareamatorer/SSA-Akademin/blob/master/VERSION.txt) till att innehålla den numeriska versionen, t.ex. ”2.3.0”.
 
