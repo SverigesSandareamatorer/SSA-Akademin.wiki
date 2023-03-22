@@ -29,8 +29,8 @@ Gör en <kbd>git commit</kbd> av alla förändringar med versionsnumret, t.ex. �
 commit-meddelande.
 
 ## Tagga med GitHub-release
-Versionen ska sedan [taggas](https://github.com/SverigesSandareamatorer/SSA-Akademin/tags)
-genom att spara en [ny release](https://github.com/SverigesSandareamatorer/SSA-Akademin/releases/new)
+Versionen ska sedan taggas genom att spara en
+[ny release](https://github.com/SverigesSandareamatorer/SSA-Akademin/releases/new)
 i GitHub. Bifoga PDF-filen från rätt Actions-körning.
 
 ## Tryckning
