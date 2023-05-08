@@ -1,4 +1,4 @@
-:bulb: Den här artikeln antar att läsaren har en hum om vad Git är, vad repository innebär, grundläggande terminalkunskaper i [Bash](https://www.gnu.org/software/bash/) och har [Git](https://www.git-scm.com) installerat på datorn.
+:bulb: Den här artikeln antar att läsaren har en hum om: vad Git är, vad repository innebär, grundläggande terminalkunskaper i [Bash](https://www.gnu.org/software/bash/) samt har [Git](https://www.git-scm.com) installerat på datorn.
 
 ## Vad är en Pull Request?
 
@@ -20,7 +20,7 @@ Innan vi gör själva Pull Request:en måste vi konfigurera Git och GitHub så a
 
 2.  Eftersom vi inte har rättigheter att skriva till projektets repo så måste vi göra vår egen, så kallade, *fork* (typ klon) av projektets repo.
 
-    Klicka på knappen "Fork" uppe till höger.
+    Klicka på knappen ”Fork” uppe till höger.
 
 3.  När du har gjort det så ser du upptill på sidan att det inte längre står `SverigesSandareamatorer/SSA-Akademin` utan att det nu står `user/SSA-Akademin`. Det är för att vi nu är inne på din egen fork (klon) av projektets repo. Här kan du göra vad som helst utan att det påverkar någon annan och det är en av styrkorna med Git.
 
