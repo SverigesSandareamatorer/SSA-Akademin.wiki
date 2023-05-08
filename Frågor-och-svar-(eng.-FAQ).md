@@ -1,27 +1,10 @@
-# Frågor och svar (eng. FAQ)
-
 Här listar vi upp de vanligaste frågor vi får och svaret på dom.
-
-- [Om SSA Akademin](#om-ssa-akademin)
-  - [Vilka är SSA-Akademin?](#1)
-  - [Vad är SSA-Akademins mål? Vad gör ni?](#2)
-  - [Kan man gå med i SSA-Akademin?](#11)
-- [Om KonCEPT](#om-koncept)
-  - [Vilken version av KonCEPT gäller för certskrivningen?](#4)
-  - [Varför jobbar ni med att uppdatera KonCEPT som utbildningsbok istället för ”Bli Radioamatör”?](#5)
-  - [Boken är alldeles för tjock! Måste den inte delas upp?](#6)
-  - [KonCEPT har gamla och dåliga bilder. Ska dom inte uppdateras?](#7)
-  - [Materialet i KonCEPT är inte pedagogiskt. Ska ni göra något åt det?](#8)
-- [Övrigt](#9)
-  - [Ska inte SSA-Akademin göra en webb-baserad interaktiv utbildning där studenten får omedelbar feedback?](#10)
 
 ## Om SSA Akademin 
 
-<a name="1"></a>
 ### Vilka är SSA-Akademin? 
 Vi är ett gäng radioamatörer och lyssnaramatörer som vill uppdatera SSA:s utbildningsmateral som har börjat bli lite gammalt på sista tiden. Hösten 2016 startades gruppen och har i ett år arbetat med att uppdatera innehållet i KonCEPT. Gruppen har ingen officiell lista med medlemmar men har några som är hyfsat regelbundna. Arbetet är ideellt och gruppen välkomnar bidrag för att uppdatera och förnya SSA:s utbildningsmaterial och metoder. [Kontakta oss](https://github.com/SverigesSandareamatorer/SSA-Akademin#kontakt).
 
-<a name="2"></a>
 ### Vad är SSA-Akademins mål? Vad gör ni? 
 
 I vårt första möte sa vi följande:
@@ -39,45 +22,37 @@ I vårt första möte sa vi följande:
 > - de som examineras ska göra bättre ifrån sig på provet
 > - de som deltar i utbildningen ska känna att det är en bra utbildning
 
-<a name="11"></a>
 ### Kan man gå med i SSA-Akademin?
 
 Självklart! Vi är fungerar med ideella krafter och arbetar kollektivt för att göra kurslitteraturen och utbildningen till SSA bättre. Vi har möten lite då och då där vi koordinerar våra krafter till det arbete som behövs göras för tillfället. Vill du delta så är det bara att [kontakta oss](https://github.com/SverigesSandareamatorer/SSA-Akademin#kontakt).
 
 ## Om KonCEPT 
 
-<a name="4"></a>
 ### Vilken version av KonCEPT gäller för certskrivningen?
 Den senast tillgängliga tryckningen av andra upplagan bör användas som instuderingsmaterial.
 
-<a name="5"></a>
 ### Varför jobbar ni med att uppdatera KonCEPT som utbildningsbok istället för "Bli Radioamatör"? 
 
 När arbetet började så beslutades att utbildningsmaterialet måste vara HAREC-komplett, d.v.s. att det måste täcka alla krav på utbildningsmaterial som står i HAREC. Det gjordes en undersökning och den kom fram till att KonCEPT var överlägset bättre än "Bli Sändaramatör" (som hade stora luckor i HAREC-täckningen) och därför fattades beslutet att arbeta med den bok som var mest komplett enligt HAREC.
 
-<a name="6"></a>
 ### Boken är alldeles för tjock! Måste den inte delas upp? 
 
 Det håller vi med om! KonCEPT var en bok som var tänkt som en lärobok men som blev mer som ett uppslag. Därför innehåller boken både en hel del förklarande element men också en hel del data och information som redan certifierade amatörer kan slå upp och finna användbart. Därför har vi haft på bordet många olika idéer för hur man ska lösa det här problemet varav en av dom var att dela upp efter teknik, reglemente. Ett annat sätt att göra det är att plocka ut de delarna som har med pedagogik att göra till en separat KonCEPT Lärobok medan allt referensmaterial så som data och tabeller hamnar i KonCEPT Referensbok.
 
 Vi hävdar att det är bättre med ett uppslagsverk som kan ge svar på alla frågor som en blivande radioamatör kan ha än en smal bok som är snabb att läsa.
 
-<a name="7"></a>
 ### KonCEPT har gamla och dåliga bilder. Ska dom inte uppdateras? 
 
 SSA behöver börja trycka böcker för att det ska finnas att köpa. Det här inledande arbetet har varit att digitalisera, rätta och förbättra så att boken uppfyller HAREC-kraven. Vi har alltså inte fokuserat på att göra illustrationer pedagogiska eller materialet utbildningsvänligt. Det finns helt enkelt inte tid. Det här innebär att vi kommer att göra dessa saker i framtiden efter att vi har gjort en bok som går att tryckas inom en snar framtid.
 
 Illustrationerna (som texten) är rakt scannade ur KonCEPT (första upplagan) men texten är på vissa ställen ändrad och har vissa tillägg. Bilderna har fått ta en lägre prioritet där men dom kommer också att uppdatera och där vill vi ha så mycket hjälp som möjligt ifrån andra intresserade att göra dom så pedagogiska som möjligt.
 
-<a name="8"></a>
 ### Materialet i KonCEPT är inte pedagogiskt. Ska ni göra något åt det? 
 
 Ja! Vi har till en början fokuserat på att bara digitalisera och se till att boken inte innehåller fel och är komplett med HAREC. När boken är korrekt och är komplett kan vi fokusera på att göra den pedagogisk och det är planer vi har diskuterat.
 
-<a name="9"></a>
 ## Övrigt 
 
-<a name="10"></a>
 ### Ska inte SSA-Akademin göra en webb-baserad interaktiv utbildning där studenten får omedelbar feedback? 
 
 Surfa in på https://akademin.ssa.se !
