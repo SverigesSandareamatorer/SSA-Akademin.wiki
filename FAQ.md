@@ -6,7 +6,7 @@ Här listar vi upp de vanligaste frågor vi får och svaret på dom.
   - [Vilka är SSA-Akademin?](#1)
   - [Vad är SSA-Akademins mål? Vad gör ni?](#2)
   - [Kan man gå med i SSA-Akademin?](#11)
-- [KonCEPT](#3)
+- [Om KonCEPT](#Om-KonCEPT)
   - [Vilken version av KonCEPT gäller för certskrivningen?](#4)
   - [Varför jobbar ni med att uppdatera KonCEPT som utbildningsbok istället för "Bli Radioamatör"?](#5)
   - [Boken är alldeles för tjock! Måste den inte delas upp?](#6)
@@ -44,8 +44,7 @@ I vårt första möte sa vi följande:
 
 Självklart! Vi är fungerar med ideella krafter och arbetar kollektivt för att göra kurslitteraturen och utbildningen till SSA bättre. Vi har möten lite då och då där vi koordinerar våra krafter till det arbete som behövs göras för tillfället. Vill du delta så är det bara att [kontakta oss](https://github.com/SverigesSandareamatorer/SSA-Akademin#kontakt).
 
-<a name="3"></a>
-## KonCEPT 
+## Om KonCEPT 
 
 <a name="4"></a>
 ### Vilken version av KonCEPT gäller för certskrivningen?
