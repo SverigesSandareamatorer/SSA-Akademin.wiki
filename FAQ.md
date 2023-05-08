@@ -2,13 +2,13 @@
 
 Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 
-- [Om SSA Akademin](#Om-SSA-Akademin)
+- [Om SSA Akademin](#om-ssa-akademin)
   - [Vilka är SSA-Akademin?](#1)
   - [Vad är SSA-Akademins mål? Vad gör ni?](#2)
   - [Kan man gå med i SSA-Akademin?](#11)
-- [Om KonCEPT](#Om-KonCEPT)
+- [Om KonCEPT](#om-koncept)
   - [Vilken version av KonCEPT gäller för certskrivningen?](#4)
-  - [Varför jobbar ni med att uppdatera KonCEPT som utbildningsbok istället för "Bli Radioamatör"?](#5)
+  - [Varför jobbar ni med att uppdatera KonCEPT som utbildningsbok istället för ”Bli Radioamatör”?](#5)
   - [Boken är alldeles för tjock! Måste den inte delas upp?](#6)
   - [KonCEPT har gamla och dåliga bilder. Ska dom inte uppdateras?](#7)
   - [Materialet i KonCEPT är inte pedagogiskt. Ska ni göra något åt det?](#8)
@@ -19,7 +19,7 @@ Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 
 <a name="1"></a>
 ### Vilka är SSA-Akademin? 
-Vi är ett gäng radioamatörer och lyssnaramatörer som vill uppdatera SSA:s utbildningsmateral som har börjat bli lite gammalt på sista tiden. Hösten 2016 startades gruppen och har i ett år arbetat med att uppdatera innehållet i KonCEPT. Gruppen har ingen officiell list med medlemmar men har några som är hyfsat regelbundna. Arbetet är helt ideellt och gruppen välkomnar bidrag för att uppdatera och förnya SSA:s utbildningsmaterial och metoder. [Kontakta oss](https://github.com/SverigesSandareamatorer/SSA-Akademin#kontakt).
+Vi är ett gäng radioamatörer och lyssnaramatörer som vill uppdatera SSA:s utbildningsmateral som har börjat bli lite gammalt på sista tiden. Hösten 2016 startades gruppen och har i ett år arbetat med att uppdatera innehållet i KonCEPT. Gruppen har ingen officiell lista med medlemmar men har några som är hyfsat regelbundna. Arbetet är ideellt och gruppen välkomnar bidrag för att uppdatera och förnya SSA:s utbildningsmaterial och metoder. [Kontakta oss](https://github.com/SverigesSandareamatorer/SSA-Akademin#kontakt).
 
 <a name="2"></a>
 ### Vad är SSA-Akademins mål? Vad gör ni? 
@@ -80,19 +80,4 @@ Ja! Vi har till en början fokuserat på att bara digitalisera och se till att b
 <a name="10"></a>
 ### Ska inte SSA-Akademin göra en webb-baserad interaktiv utbildning där studenten får omedelbar feedback? 
 
-Ja, det har vi planer på! Under första mötet sa vi att vi ville skapa en webbplattform:
-
-> Webbplattformen ska...
->
-> - vara interaktiv
-> 	- ...inte bara förmedla information som text, illustrationer och video utan också utmana användaren till att använda sin nyförvärvade kunskap bland annat genom frågeformulär men gärna även genom andra övningar.
-> 	- ...testa användaren ofta så att denne vet vilka kunskapsluckor som finns och vad som användaren kan. Detta är även information som läraren kan ta del av för att få en uppfattning om vilka svårigheter studenterna har.
-> 	- ...ge feedback till användaren och gärna ge användaren en förklaring till vad som blev rätt, vad som blev fel och varför.
-> - vara uppbyggd i moduler(/moment)
-> 	- ...ge användaren en tydlig bild över vilka moduler användaren har behärskat och vilka som användaren behöver jobba mer på.
-> 	- ...vara uppbyggd så att lärarna stöds i hur kursen kan genomföras samtidigt som den ska kunna vara flexibel för de lärare som vill ha ett eget upplägg.
-> 	- ...göra det tydligare för både lärare och användare vart relevant information kan hittas för att klara respektive modul samt fördjupning för de som är intresserade.
-> 	- ...helst ha ett pedagogiskt upplägg som är uppbyggd efter HAREC (CEPT T/R 61-02) för att underlätta framtida utveckling av material och för att harmonisera utbildningen med standarden i sig.
-> - stödja olika inlärningssätt
-> 	- ...framföra utbildningsmaterialet på olika sätt så att så många inlärningsstilar som möjligt täcks.
-> - ...kunna användas i såväl distansutbildning som ett komplement i klassrummet (t.ex. Flipped Classroom).
+Surfa in på https://akademin.ssa.se !
