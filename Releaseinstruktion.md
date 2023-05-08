@@ -1,6 +1,4 @@
-# Release-instruktion
-
-Release-anteckningar för **KonCEPT för amatörradiocertifikat**. För att göra
+Release-instruktion för **KonCEPT för amatörradiocertifikat**. För att göra
 release av tryckoriginal av KonCEPT ska följande steg göras:
 
 ## Beslut om release
