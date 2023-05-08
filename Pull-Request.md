@@ -1,6 +1,4 @@
-# Pull Request
-
-:bulb: Den här artikeln antar att läsaren har en hum om vad Git är, vad repository innebär, grundläggande terminalkunskaper i Bash och har Git installerat på datorn.
+:bulb: Den här artikeln antar att läsaren har en hum om vad Git är, vad repository innebär, grundläggande terminalkunskaper i [Bash](https://www.gnu.org/software/bash/) och har [Git](https://www.git-scm.com) installerat på datorn.
 
 ## Vad är en Pull Request?
 
