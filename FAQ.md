@@ -2,7 +2,7 @@
 
 Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 
-- [Allmänt](#0)
+- [Om SSA Akademin](#Om-SSA-Akademin)
   - [Vilka är SSA-Akademin?](#1)
   - [Vad är SSA-Akademins mål? Vad gör ni?](#2)
   - [Kan man gå med i SSA-Akademin?](#11)
@@ -15,8 +15,7 @@ Här listar vi upp de vanligaste frågor vi får och svaret på dom.
 - [Övrigt](#9)
   - [Ska inte SSA-Akademin göra en webb-baserad interaktiv utbildning där studenten får omedelbar feedback?](#10)
 
-<a name="0"></a>
-## Allmänt 
+## Om SSA Akademin 
 
 <a name="1"></a>
 ### Vilka är SSA-Akademin? 
