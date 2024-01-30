@@ -18,6 +18,9 @@ Uppdatera vid behov tryckort och tryckår.
 ## Uppdatering av version
 Uppdatera filen [`VERSION.txt`](https://github.com/SverigesSandareamatorer/SSA-Akademin/blob/master/VERSION.txt) till att innehålla den numeriska versionen, t.ex. ”2.3.0”.
 
+## Förordet
+Kontrollera om förordet behöver ändras.
+
 ## Uppdatering av ändringsloggen
 Lägg till viktiga förändringar sedan förra tryckningen i filen [CHANGELOG.md](https://github.com/SverigesSandareamatorer/SSA-Akademin/blob/master/CHANGELOG.md).
 Se till så länkarna i dokumentet pekar till rätt versioner.
